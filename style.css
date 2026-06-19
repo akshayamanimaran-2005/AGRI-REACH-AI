@@ -1,0 +1,313 @@
+/* ---------- RESET ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: "Nirmala UI", sans-serif;
+    background: #f4f6f9;
+}
+
+/* ---------- TOP BAR ---------- */
+.top-bar {
+    background: #1f5c2c;
+    color: white;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    width: 100%;
+}
+
+.top-bar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.top-bar .btn {
+    background: #f5a623;
+    color: white;
+    padding: 6px 18px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.top-bar .btn:hover {
+    background: #e0951d;
+}
+
+/* ---------- HEADER ---------- */
+header {
+    background: white;
+    padding: 18px 40px;
+    border-bottom: 3px solid #1f5c2c;
+    width: 100%;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.logo-area img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.logo-area h1 {
+    font-size: 26px;
+    color: #1f5c2c;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo-area p {
+    font-size: 14px;
+    color: #555;
+    margin: 4px 0 0;
+}
+
+/* ---------- NAVIGATION ---------- */
+nav {
+    background: #1f5c2c;
+    width: 100%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    font-size: 15px;
+    transition: background 0.3s;
+    white-space: nowrap;
+}
+
+nav ul li a:hover {
+    background: #174922;
+}
+
+/* ---------- SLIDER — KEY FIX ---------- */
+.slider {
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    position: relative;
+}
+
+.slider .slide {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: none;        /* all hidden by default */
+}
+
+.slider .slide.active {
+    display: block;       /* only active one shows */
+}
+
+/* ---------- LOGIN SECTION ---------- */
+.login-section {
+    background: #f2f2f2;
+    padding: 30px;
+    text-align: center;
+}
+
+.login-section h2 {
+    margin-bottom: 20px;
+    color: #1f5c2c;
+}
+
+.login-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.login-card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.login-card h3 {
+    color: #1f5c2c;
+    margin-bottom: 12px;
+}
+
+.login-card a {
+    display: block;
+    color: #1f5c2c;
+    text-decoration: none;
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.login-card a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- ANNOUNCEMENT ---------- */
+.announcement {
+    background: #fff8e1;
+    padding: 12px 30px;
+    border-left: 5px solid #f9a825;
+}
+
+.announcement h2 {
+    font-size: 15px;
+    color: #333;
+    display: inline;
+    margin-right: 10px;
+}
+
+/* ---------- FEATURES ---------- */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px 30px;
+    background: white;
+}
+
+.features .card {
+    background: #f4f6f9;
+    border-radius: 10px;
+    padding: 25px 20px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.features .card:hover {
+    transform: translateY(-5px);
+}
+
+.features .card i {
+    font-size: 36px;
+    color: #1f5c2c;
+    margin-bottom: 10px;
+}
+
+.features .card h3 {
+    font-size: 16px;
+    color: #1f5c2c;
+    margin-bottom: 8px;
+}
+
+.features .card p {
+    font-size: 13px;
+    color: #555;
+}
+
+/* ---------- ABOUT ---------- */
+.about {
+    background: #e8f5e9;
+    padding: 30px 40px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #1f5c2c;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.about p {
+    font-size: 15px;
+    color: #333;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background: #1f5c2c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+footer h4 {
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #ccc;
+}
+
+/* ---------- DASHBOARD ---------- */
+.topbar {
+    background: #1f5c2c;
+    color: white;
+    padding: 15px 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn-theme {
+    background: #1f5c2c;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-theme:hover {
+    background: #174922;
+    color: white;
+}
+
+.left-panel {
+    background: #1f5c2c;
+    color: white;
+    height: 100vh;
+    padding: 60px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+.footer {
+    background: #1f5c2c;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
